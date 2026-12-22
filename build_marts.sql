@@ -12,3 +12,9 @@
 
 -- Step 5: Mart - Create priority roles mart (snapshot mart)
 .read 5_create_priority_mart.sql
+
+-- Step 6: Mart - Update priority mart
+.read 6_update_priorityMart.sql
+
+-- Step 7: Mart - Create company mart table
+.read 7_create_company_mart.sql
