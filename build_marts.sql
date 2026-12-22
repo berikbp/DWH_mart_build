@@ -3,3 +3,6 @@
 
 -- Step 2 DW Load data
 .read 2_load_schema_dw.sql
+
+-- Step 3: Mart - Create flat mart table (denormalized data warehouse)
+.read 3_create_flat_mart.sql
